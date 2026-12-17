@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>百变聂星 · 更衣室</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bubbles" id="bubbles"></div>
+
+<!-- 开始页 -->
+<div class="splash" id="splash">
+  <div class="splash-card">
+    <div class="splash-title">百变聂星</div>
+    <div class="splash-sub">✿ 更衣室 ✿</div>
+    <div class="splash-doll" id="splashDoll"></div>
+    <button class="candy big" id="startBtn">开始换装 ♪</button>
+    <div class="splash-tip">点击或拖拽衣橱里的单品，给娃娃换上新造型</div>
+  </div>
+</div>
+
+<header class="topbar">
+  <div class="logo">♡ 百变聂星 <span>更衣室</span></div>
+  <div class="sound-btns">
+    <button class="round" id="musicBtn" title="背景音乐">♫</button>
+    <button class="round" id="sfxBtn" title="按钮音效">🔔</button>
+  </div>
+</header>
+
+<main class="layout">
+  <section class="stage-wrap">
+    <div class="stage" id="stage">
+      <div class="doll" id="doll"></div>
+      <div class="drop-hint">松手就能穿上啦 ♡</div>
+      <div class="fx" id="fx"></div>
+    </div>
+    <div class="toolbar">
+      <button class="candy" id="randomBtn">🎲 随机搭配</button>
+      <button class="candy mint" id="resetBtn">🔄 恢复初始</button>
+      <button class="candy gold" id="saveBtn">📷 保存造型</button>
+    </div>
+  </section>
+
+  <section class="closet">
+    <nav class="tabs" id="tabs"></nav>
+    <div class="tab-tip" id="tabTip"></div>
+    <div class="filters" id="filters"></div>
+    <div class="grid" id="grid"></div>
+    <div class="gallery-head">我的造型 <small>（点击可还原，最多保存 12 套）</small></div>
+    <div class="gallery" id="gallery"></div>
+  </section>
+</main>
+
+<div class="toast" id="toast"></div>
+
+<script src="assets.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
